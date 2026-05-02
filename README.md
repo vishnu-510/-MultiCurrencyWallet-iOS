@@ -29,9 +29,9 @@ A modern iOS application for managing multiple currencies with real-time exchang
 ## 📱 Screenshots
 
 <p align="center">
-  <img src="wallet1.png" width="250"/>
-  <img src="wallet2.png" width="250"/>
-  <img src="wallet3.png" width="250"/>
+  <img src="./wallet1.png" width="220"/>
+  <img src="./wallet2.png" width="220"/>
+  <img src="./wallet3.png" width="220"/>
 </p>
 
 ---
