@@ -1,21 +1,21 @@
-# 💰 MultiCurrency Wallet – iOS Finance App
+#  MultiCurrency Wallet – iOS Finance App
 
 A modern iOS application for managing multiple currencies with real-time exchange rates, transaction tracking, and spending insights.
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 💱 Real-time currency conversion using REST APIs  
-- 📊 Portfolio tracking with dynamic charts (Swift Charts)  
-- 💸 Send money between currencies with live rate calculation  
-- 📜 Transaction history with detailed logs  
-- 📈 Spending insights (weekly trends, category breakdown)  
-- 🔄 Batch conversion with undo support  
+-  Real-time currency conversion using REST APIs  
+-  Portfolio tracking with dynamic charts (Swift Charts)  
+-  Send money between currencies with live rate calculation  
+-  Transaction history with detailed logs  
+-  Spending insights (weekly trends, category breakdown)  
+-  Batch conversion with undo support  
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - Swift
 - SwiftUI
@@ -26,7 +26,7 @@ A modern iOS application for managing multiple currencies with real-time exchang
 
 ---
 
-## 📱 Screenshots
+##  Screenshots
 
 <p align="center">
   <img src="./wallet1.png" width="220"/>
@@ -36,7 +36,7 @@ A modern iOS application for managing multiple currencies with real-time exchang
 
 ---
 
-## 🧠 What I Learned
+##  What I Learned
 
 - Real-time API integration with async/await  
 - Financial data modeling and currency conversion logic  
@@ -46,7 +46,7 @@ A modern iOS application for managing multiple currencies with real-time exchang
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Add authentication (Firebase/Auth)  
 - Cloud sync for transactions  
@@ -55,7 +55,7 @@ A modern iOS application for managing multiple currencies with real-time exchang
 
 ---
 
-## 📦 Installation
+##  Installation
 
 bash git clone https://github.com/your-username/MultiCurrencyWallet-iOS.git 
 
@@ -63,7 +63,7 @@ Open in Xcode → Run on simulator
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 Vishnu Kumar  
 iOS Developer | Swift | Audio + Finance App
