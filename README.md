@@ -55,13 +55,6 @@ A modern iOS application for managing multiple currencies with real-time exchang
 
 ---
 
-##  Installation
-
-bash git clone https://github.com/your-username/MultiCurrencyWallet-iOS.git 
-
-Open in Xcode → Run on simulator
-
----
 
 ##  Author
 
